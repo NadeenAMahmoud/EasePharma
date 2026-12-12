@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36268848/README.md)
 # EasePharma
 
 A web platform for finding, comparing and ordering medicines across nearby pharmacies, with a separate administration side for inventory, orders and customer support.
